@@ -1,3 +1,8 @@
+> [!WARNING]
+> **THIS PROJECT IS ARCHIVED**
+>
+> It is no longer maintained and will not receive updates. The code stays available for reference.
+
 # 基于视觉的智能培养箱 — 后端服务器
 
 连接物联网设备（MCU）、阿里云 OSS 对象存储、阿里云 Tablestore 时序数据库的中间件服务器，提供 MQTT 消息处理、数据持久化与 Web 可视化查询能力。
